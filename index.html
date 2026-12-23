@@ -2,327 +2,298 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PMC Moto Racing | Oficina e Motopeças em Juazeiro do Norte</title>
-<meta name="description" content="Oficina especializada em motos de alta e baixa cilindrada em Juazeiro do Norte. Revisão, diagnóstico, injeção eletrônica e suspensão. Chame no WhatsApp.">
-
-<!-- ===== PIXEL META / GTM: colar aqui o código do cliente =====
-     Evento sugerido no clique do WhatsApp: Contact (classe .js-whats)
-================================================================ -->
-
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oficina de moto de alta cilindrada em Juazeiro do Norte | PMC Moto Racing</title>
+<meta name="description" content="Revisão, suspensão, diagnóstico e injeção eletrônica para Africa Twin, Tiger e outras motos de alta cilindrada em Juazeiro do Norte. Agende pelo WhatsApp.">
+<meta property="og:title" content="PMC Moto Racing | Alta cilindrada em Juazeiro do Norte">
+<meta property="og:description" content="Revisão, suspensão, diagnóstico e injeção eletrônica para motos de alta cilindrada. Agende pelo WhatsApp.">
+<meta name="theme-color" content="#07090f">
+<link rel="icon" href="img/logo-pmc.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Saira:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --bg:#05070d; --bg2:#0a0f1c; --card:#0f1626; --line:#1d2a44;
-    --txt:#f4f7ff; --muted:#a3adc2; --brand:#2f7bff; --brand2:#5ea0ff; --glow:rgba(47,123,255,.55); --yellow:#ffd400; --chrome:linear-gradient(180deg,#ffffff,#b9c2d0 45%,#6d7889 55%,#e6ebf2);
-    --whats:#25d366; --radius:14px;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--txt);line-height:1.55;-webkit-font-smoothing:antialiased}
-  a{color:inherit;text-decoration:none}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-  section{padding:56px 0}
-  h1,h2,h3{line-height:1.15;letter-spacing:-.01em}
-  h2{font-size:clamp(1.5rem,4.5vw,2.2rem);margin-bottom:12px}
-  .eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--brand);margin-bottom:10px}
-  .lead{color:var(--muted);font-size:1.05rem;max-width:620px}
-
-  /* topo */
-  header{position:sticky;top:0;z-index:20;background:rgba(5,7,13,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--brand);box-shadow:0 1px 18px var(--glow)}
-  header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-  .logo{font-weight:900;font-size:1.25rem;letter-spacing:.02em;font-style:italic}
-  .logo{display:flex;align-items:center;gap:8px}
-  .logo img{width:40px;height:40px;border-radius:50%;box-shadow:0 0 12px var(--glow);font-style:normal}
-  .logo b{background:var(--chrome);-webkit-background-clip:text;background-clip:text;color:transparent}
-  .logo span{color:var(--brand2);text-shadow:0 0 12px var(--glow);font-size:.85em;margin-left:4px}
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:800;border-radius:999px;padding:16px 26px;font-size:1rem;transition:transform .15s,filter .15s;cursor:pointer;border:0}
-  .btn:hover{transform:translateY(-1px);filter:brightness(1.08)}
-  .btn-whats{background:var(--whats);color:#06240f}
-  .btn-sm{padding:10px 16px;font-size:.9rem}
-  .btn-ghost{border:1.5px solid var(--line);color:var(--txt);background:transparent}
-  .btn svg{width:22px;height:22px;flex:none}
-
-  /* hero */
-  .hero{padding:44px 0 56px;background:
-      radial-gradient(900px 420px at 85% -10%,rgba(47,123,255,.35),transparent 60%),
-      radial-gradient(500px 300px at 0 110%,rgba(47,123,255,.15),transparent 70%),
-      linear-gradient(180deg,var(--bg2),var(--bg))}
-  .hero-grid{display:grid;gap:32px;align-items:center}
-  .hero h1{font-size:clamp(2rem,7.5vw,3.4rem);margin-bottom:16px}
-  .hero h1 em{font-style:normal;color:var(--yellow)}
-  .hero .lead{margin-bottom:26px}
-  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
-  .chips{display:flex;flex-wrap:wrap;gap:8px}
-  .chip{font-size:.85rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
-  .photo{aspect-ratio:4/3;border-radius:var(--radius);border:1.5px dashed #2a3b5e;background:repeating-linear-gradient(45deg,#0b1220,#0b1220 12px,#0e1628 12px,#0e1628 24px);display:flex;align-items:center;justify-content:center;text-align:center;color:#5f6f8f;font-size:.85rem;padding:16px}
-
-  .pic{width:100%;display:block;object-fit:cover;border-radius:var(--radius);border:1px solid var(--line);box-shadow:0 0 30px rgba(47,123,255,.2)}
-  .hero-pic{aspect-ratio:4/5;max-height:520px;object-position:center 30%}
-  .feature .pic{aspect-ratio:4/5;max-height:420px}
-  .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:28px}
-  .gallery figure{margin:0}
-  .gallery .pic{aspect-ratio:1/1}
-  .gallery figcaption{font-size:.85rem;color:var(--muted);margin-top:6px}
-  @media(min-width:760px){.gallery{grid-template-columns:repeat(3,1fr)}}
-  /* faixa */
-  .strip{background:linear-gradient(90deg,#123a9c,var(--brand),#123a9c);color:#fff;padding:16px 0;font-weight:800;letter-spacing:.02em;font-style:italic;box-shadow:0 0 24px var(--glow)}
-  .strip .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;text-align:center;font-size:.95rem}
-
-  /* cards */
-  .grid{display:grid;gap:16px;margin-top:28px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
-  .card h3{font-size:1.1rem;margin-bottom:6px}
-  .card p{color:var(--muted);font-size:.96rem}
-  .ico{width:42px;height:42px;border-radius:10px;background:rgba(47,123,255,.16);color:var(--brand2);display:flex;align-items:center;justify-content:center;margin-bottom:14px;font-size:1.3rem}
-
-  /* destaque suspensão */
-  .feature{background:linear-gradient(135deg,#0c1a3a,#0a0f1c);border:1px solid rgba(47,123,255,.5);box-shadow:0 0 40px rgba(47,123,255,.18);border-radius:20px;padding:28px;display:grid;gap:24px;align-items:center}
-  .compare{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .compare div{border-radius:12px;padding:16px;text-align:center}
-  .compare .bad{background:#121a2b;color:var(--muted)}
-  .compare .good{background:rgba(255,212,0,.1);border:1px solid rgba(255,212,0,.55)}
-  .compare .good strong{color:var(--yellow)}
-  .compare small{display:block;font-size:.8rem;margin-bottom:4px}
-  .compare strong{font-size:1.25rem}
-
-  /* passos */
-  .steps{counter-reset:s;display:grid;gap:14px;margin-top:28px}
-  .step{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
-  .step::before{counter-increment:s;content:counter(s);flex:none;width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff;font-weight:900;box-shadow:0 0 14px var(--glow);display:flex;align-items:center;justify-content:center}
-  .step p{color:var(--muted);font-size:.95rem}
-
-  /* faq */
-  details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:10px}
-  summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
-  summary::-webkit-details-marker{display:none}
-  summary::after{content:"+";color:var(--brand);font-size:1.3rem;line-height:1}
-  details[open] summary::after{content:"–"}
-  details p{color:var(--muted);margin-top:10px;font-size:.96rem}
-
-  /* local */
-  .local{display:grid;gap:20px}
-  .info p{margin-bottom:10px;color:var(--muted)}
-  .info strong{color:var(--txt)}
-  .map{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);min-height:260px;background:var(--card)}
-  .map iframe{width:100%;height:100%;min-height:260px;border:0;filter:grayscale(.3)}
-
-  /* cta final */
-  .final{text-align:center;background:radial-gradient(700px 300px at 50% 0,rgba(47,123,255,.3),transparent 70%)}
-  .final .lead{margin:0 auto 26px}
-
-  footer{border-top:1px solid var(--line);padding:26px 0 96px;color:#737a83;font-size:.85rem;text-align:center}
-
-  /* botão flutuante */
-  .float{position:fixed;right:16px;bottom:16px;z-index:30;width:60px;height:60px;border-radius:50%;background:var(--whats);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.45)}
-  .float svg{width:32px;height:32px;fill:#fff}
-
-  @media(min-width:760px){
-    section{padding:80px 0}
-    .hero{padding:72px 0 80px}
-    .hero-grid{grid-template-columns:1.1fr .9fr}
-    .grid-3{grid-template-columns:repeat(3,1fr)}
-    .grid-2{grid-template-columns:repeat(2,1fr)}
-    .feature{grid-template-columns:1.2fr .8fr;padding:40px}
-    .steps{grid-template-columns:repeat(3,1fr)}
-    .step{flex-direction:column}
-    .local{grid-template-columns:1fr 1fr;align-items:stretch}
-    footer{padding-bottom:30px}
-  }
+:root{--noite:#07090f;--noite2:#0e121c;--piso:#1f57b8;--piso2:#17458f;--faixa:#ffd60a;--claro:#eef1f5;--tinta:#10141d;--cinza:#4c5566;--zap:#1fae55}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font:400 17px/1.6 Saira,system-ui,sans-serif;color:var(--tinta);background:#fff;font-variant-numeric:lining-nums;overflow-x:hidden}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.w{width:min(1180px,100% - 44px);margin-inline:auto}
+h1,h2,h3{font-family:"Saira Condensed",Saira,sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.005em;text-wrap:balance}
+h2{font-size:clamp(2.2rem,4.4vw,3.5rem)}
+h3{font-size:1.65rem;font-weight:700}
+.sec{padding:clamp(68px,9vw,124px) 0}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:58px;padding:12px 28px;border-radius:6px;background:var(--faixa);color:#10141d;font-weight:600;font-size:1.1rem;line-height:1.2;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:transform .2s,background .2s}
+.bt:hover{transform:translateY(-2px);background:#ffe34d}
+.bt svg{width:25px;height:25px;flex:none}
+:focus-visible{outline:3px solid var(--faixa);outline-offset:3px}
+/* topo */
+.top{position:absolute;inset:0 0 auto;z-index:5;color:#fff}
+.top .w{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 0}
+.logo img{height:82px;width:auto}
+.menu{display:flex;gap:30px;font-weight:500;font-size:1rem}
+.menu a{text-decoration:none;opacity:.86}.menu a:hover{opacity:1;text-decoration:underline;text-decoration-color:var(--faixa);text-underline-offset:7px;text-decoration-thickness:3px}
+/* primeira tela */
+.hero{position:relative;background:var(--noite);color:#fff;overflow:hidden}
+.hero .w{position:relative;z-index:2;min-height:min(900px,100vh);display:flex;align-items:center;padding:128px 0 72px}
+.hero .txt{width:min(560px,48%)}
+.hero h1{font-size:clamp(2.75rem,5.5vw,4.7rem)}
+.hero h1 em{font-style:normal;color:var(--faixa)}
+.hero p{margin:22px 0 32px;font-size:1.2rem;color:#ccd3df;max-width:31em}
+.hero small{display:block;margin-top:22px;font-size:1rem;color:#a4aebf}
+.foto{position:absolute;inset:0 0 0 auto;width:53%;background:var(--faixa);clip-path:polygon(17% 0,100% 0,100% 100%,0 100%)}
+.foto img{width:100%;height:100%;object-fit:cover;object-position:46% 62%;clip-path:polygon(calc(17% + 14px) 0,100% 0,100% 100%,14px 100%)}
+.foto::after{content:"";position:absolute;inset:0 0 auto;height:150px;background:linear-gradient(rgba(5,8,14,.82),rgba(5,8,14,0));clip-path:polygon(17% 0,100% 0,100% 100%,14% 100%)}
+/* piso azul */
+.piso{background:var(--piso);color:#fff;border-top:14px solid var(--faixa)}
+.piso .w{padding:clamp(46px,6vw,76px) 0;display:grid;grid-template-columns:1.6fr 1fr;gap:34px 72px;align-items:center}
+.piso p{font-size:clamp(1.22rem,1.9vw,1.5rem);line-height:1.5;font-weight:500;text-wrap:pretty}
+.piso ul{list-style:none;font-family:"Saira Condensed";font-weight:700;font-size:1.55rem;line-height:1.25}
+.piso li{padding:9px 0;border-bottom:2px solid rgba(255,255,255,.28)}.piso li:last-child{border:0}
+/* serviços */
+.serv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(36px,5.5vw,80px);align-items:start}
+.serv figure{position:sticky;top:32px}
+.serv figure img{width:100%;aspect-ratio:4/4.9;object-fit:cover;object-position:50% 40%;border-radius:4px}
+figcaption{margin-top:12px;font-size:.95rem;color:var(--cinza)}
+.lista{list-style:none;margin-top:30px}
+.lista li{padding:24px 0;border-top:3px solid var(--tinta)}
+.lista li:nth-child(1){border-color:var(--faixa);border-width:8px}
+.lista p{margin-top:8px;color:var(--cinza)}
+/* suspensão */
+.susp{background:var(--noite);color:#fff}
+.susp .w{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(36px,6vw,90px);align-items:center}
+.susp h2{margin-bottom:22px}
+.susp p{color:#c5ccd9;margin-bottom:18px;max-width:34em}
+.susp ul{list-style:none;margin:28px 0 34px}
+.susp li{padding:16px 0 16px 24px;border-left:6px solid var(--faixa);margin-bottom:12px;background:var(--noite2)}
+.susp li b{font-family:"Saira Condensed";font-size:1.4rem;font-weight:700;display:block;line-height:1.15}
+.susp li span{color:#aab3c3}
+.par{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;align-items:end}
+.par img{width:100%;object-fit:cover;border-radius:4px}
+.par img:first-child{aspect-ratio:9/15}
+.par img:last-child{aspect-ratio:9/14;margin-bottom:-46px}
+/* dono */
+.dono{background:var(--claro)}
+.dono .w{display:grid;grid-template-columns:minmax(0,360px) 1fr;gap:clamp(36px,7vw,110px);align-items:center}
+.dono video{width:100%;aspect-ratio:9/16;border-radius:8px;background:#000;object-fit:cover}
+.dono p{margin-top:20px;max-width:35em;color:var(--cinza);font-size:1.1rem}
+.dono .bt{margin-top:30px}
+.dono dl{margin-top:30px;max-width:35em}
+.dono dt{font-family:"Saira Condensed";font-weight:700;font-size:1.4rem;line-height:1.15}
+.dono dd{color:var(--cinza);padding-bottom:18px;margin-bottom:18px;border-bottom:1px solid #cdd4de}
+.dono dd:last-child{border:0;margin:0;padding:0}
+/* pedido */
+.pede{background:var(--piso);color:#fff;position:relative}
+.pede .w{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(36px,6vw,90px);align-items:start}
+.pede ol{list-style:none;margin-top:28px;counter-reset:p}
+.pede ol li{counter-increment:p;display:grid;grid-template-columns:52px 1fr;padding:14px 0;color:#dbe6fb}
+.pede ol li::before{content:counter(p);font:800 2.5rem/1 "Saira Condensed";color:var(--faixa)}
+.pede ol b{display:block;color:#fff;font-size:1.12rem}
+.box{background:#fff;color:var(--tinta);padding:clamp(24px,3.4vw,42px);border-radius:8px;border-top:10px solid var(--faixa)}
+fieldset{border:0;margin-bottom:26px}
+legend{font-family:"Saira Condensed";font-weight:700;font-size:1.5rem;margin-bottom:12px}
+.ops{display:flex;flex-wrap:wrap;gap:10px}
+.ops label{position:relative;cursor:pointer}
+.ops input{position:absolute;opacity:0;inset:0}
+.ops span{display:block;padding:12px 17px;border:2px solid #c6cedb;border-radius:6px;font-weight:500;line-height:1.3;transition:.15s}
+.ops label:hover span{border-color:var(--piso)}
+.ops input:checked+span{background:var(--piso);border-color:var(--piso);color:#fff}
+.ops input:focus-visible+span{outline:3px solid var(--faixa);outline-offset:2px}
+.box .bt{width:100%}
+.box small{display:block;margin-top:14px;color:var(--cinza);font-size:.95rem;text-align:center}
+/* dúvidas */
+.duv{display:grid;grid-template-columns:1fr 1.7fr;gap:clamp(30px,6vw,90px);align-items:start}
+.duv img{margin-top:30px;width:100%;aspect-ratio:3/2;object-fit:cover;object-position:35% 50%;border-radius:4px}
+details{border-bottom:2px solid #d8dee7}
+details:first-of-type{border-top:2px solid #d8dee7}
+summary{cursor:pointer;list-style:none;padding:21px 44px 21px 0;font-weight:600;font-size:1.13rem;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:50%;width:12px;height:12px;border:solid var(--piso);border-width:0 3px 3px 0;transform:translateY(-70%) rotate(45deg);transition:.2s}
+details[open] summary::after{transform:translateY(-30%) rotate(225deg)}
+details p{padding:0 40px 23px 0;color:var(--cinza)}
+/* endereço */
+.end{background:var(--noite);color:#fff}
+.end .w{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(36px,6vw,90px);align-items:center}
+.end figure img{width:100%;aspect-ratio:1/1.06;object-fit:cover;object-position:50% 72%;border-radius:4px}
+.end address{font-style:normal;font-size:1.22rem;line-height:1.5;margin:24px 0}
+.end table{border-collapse:collapse;margin-bottom:32px;color:#ccd3df}
+.end td{padding:7px 28px 7px 0;vertical-align:top}.end td:first-child{color:#fff;font-weight:600}
+.acoes{display:flex;flex-wrap:wrap;gap:14px}
+.bt.vaz{background:none;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}.bt.vaz:hover{background:rgba(255,255,255,.1)}
+footer{background:var(--noite);color:#939daf;font-size:.95rem;border-top:14px solid var(--faixa)}
+footer .w{padding:26px 0;display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between}
+.fixo{display:none}
+@media(max-width:860px){
+ .menu{display:none}
+ .top .w{padding:12px 0}.logo img{height:66px}
+ .hero .w{display:block;min-height:0;padding:100px 0 30px}
+ .hero .txt{width:auto}
+ .hero h1{font-size:clamp(2.6rem,12vw,3.5rem)}
+ .hero p{margin:16px 0 24px;font-size:1.12rem}
+ .hero .bt{width:100%}.hero small{margin-top:14px}
+ .foto{position:relative;width:100%;height:106vw;max-height:860px;clip-path:polygon(0 13%,100% 0,100% 100%,0 100%)}
+ .foto img{clip-path:polygon(0 calc(13% + 11px),100% 11px,100% 100%,0 100%);object-position:50% 45%}
+ .foto::after{display:none}
+ .piso{border:0}
+ .piso .w,.serv,.susp .w,.dono .w,.pede .w,.duv,.end .w{grid-template-columns:minmax(0,1fr)}
+ .serv figure{position:static;order:-1}.serv figure img{aspect-ratio:1/1}
+ .par{margin-bottom:46px}
+ .dono video{max-width:340px;margin:auto}.dono .bt,.susp .bt,.end .bt{width:100%}
+ .dono .v{order:2}
+ .duv img{display:none}
+ .fixo{display:flex;position:fixed;inset:auto 14px 14px;z-index:20;box-shadow:0 8px 28px rgba(0,0,0,.4);transform:translateY(140%);transition:transform .3s}
+ .fixo.on{transform:none}
+ footer .w{padding-bottom:96px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
-<link rel="canonical" href="https://pmcmotoracing.com.br/">
 
-<!--pb5-rastreio {"conversao": "AW-18605012994/TxW2CKGW0tIdEILwx6dF", "pixel": "1892378968625353"}-->
+<!--pb5-rastreio {"ads": "AW-18605012994", "conversao": "AW-18605012994/TxW2CKGW0tIdEILwx6dF", "pixel": "1892378968625353"}-->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18605012994"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','AW-18605012994');</script>
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1892378968625353');fbq('track','PageView');</script>
-<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me/"],a[href*="api.whatsapp.com"],a[data-wa]');if(!a)return;gtag('event','conversion',{send_to:'AW-18605012994/TxW2CKGW0tIdEILwx6dF'});},true);</script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me/"],a[href*="api.whatsapp.com"],a[data-wa]');if(!a)return;if(window.fbq)fbq('track','Lead');window.dataLayer=window.dataLayer||[];dataLayer.push({event:'whatsapp_click'});gtag('event','conversion',{send_to:'AW-18605012994/TxW2CKGW0tIdEILwx6dF'});},true);</script>
 <!--/pb5-rastreio-->
+<!--pb5-seo-->
+<link rel="canonical" href="https://paulobraga91.github.io/lp-pmc-moto-racing/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://paulobraga91.github.io/lp-pmc-moto-racing/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://paulobraga91.github.io/lp-pmc-moto-racing/img/africa-twin-na-rampa.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MotorcycleRepair", "@id": "https://paulobraga91.github.io/lp-pmc-moto-racing/#negocio", "name": "PMC Moto Racing", "url": "https://paulobraga91.github.io/lp-pmc-moto-racing/", "description": "Oficina especializada em motos de alta cilindrada em Juazeiro do Norte: revisão, suspensão, diagnóstico e injeção eletrônica.", "telephone": "+5588994027897", "image": "https://paulobraga91.github.io/lp-pmc-moto-racing/img/africa-twin-na-rampa.jpg", "address": {"@type": "PostalAddress", "streetAddress": "Rua da Imprensa, 390, Cajuína São Geraldo", "addressLocality": "Juazeiro do Norte", "addressRegion": "CE", "postalCode": "63022-355", "addressCountry": "BR"}, "sameAs": ["https://www.instagram.com/pmc.motoracing/"], "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Revisão de moto de alta cilindrada"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Revisão de Africa Twin"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Manutenção de suspensão de moto"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Diagnóstico e injeção eletrônica"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Troca de óleo e peças"}}]}, {"@type": "FAQPage", "@id": "https://paulobraga91.github.io/lp-pmc-moto-racing/#duvidas", "mainEntity": [{"@type": "Question", "name": "Onde fazer revisão de Africa Twin em Juazeiro do Norte?", "acceptedAnswer": {"@type": "Answer", "text": "Na PMC Moto Racing, na Rua da Imprensa, 390, Cajuína São Geraldo. A oficina é especializada em motos de alta cilindrada e atende Africa Twin. Agende pelo WhatsApp (88) 99402-7897."}}, {"@type": "Question", "name": "Vocês mexem em suspensão de moto grande?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Fazemos revisão e revitalização de suspensão, inclusive quando há vazamento. Já fizemos esse serviço em Africa Twin CRF 1000 e em Tiger 900."}}, {"@type": "Question", "name": "O orçamento sai antes do serviço?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Avaliamos a moto e você aprova o orçamento antes de começarmos."}}, {"@type": "Question", "name": "Quanto tempo a moto fica na oficina?", "acceptedAnswer": {"@type": "Answer", "text": "Depende do serviço e da peça. O prazo vai junto com o orçamento, depois da avaliação."}}, {"@type": "Question", "name": "Atendem moto de baixa cilindrada?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. A especialidade é alta cilindrada, mas também fazemos revisão, troca de óleo e manutenção em motos do dia a dia."}}]}, {"@type": "WebSite", "@id": "https://paulobraga91.github.io/lp-pmc-moto-racing/#site", "url": "https://paulobraga91.github.io/lp-pmc-moto-racing/", "name": "PMC Moto Racing", "inLanguage": "pt-BR"}]}</script>
+<!--/pb5-seo-->
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="zap" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.7.9c-.2.2-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.2-.4.700-1.300.1-.2 0-.3 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.8.8-1.100 1.900-.7 3.100.7 2 2.900 4.600 6 5.700 1.800.7 2.500.5 3.300.2.700-.3 1.300-.9 1.400-1.500.1-.4.1-.7 0-.8l-.300-.300Z"/></symbol></svg>
 
-<header>
-  <div class="wrap">
-    <div class="logo"><img src="img/pmc-logo.jpg" alt="Logo PMC Gonçalves"><b>PMC</b><span>MOTO RACING</span></div>
-    <a class="btn btn-whats btn-sm js-whats" data-origem="topo" href="#" target="_blank" rel="noopener">WhatsApp</a>
-  </div>
-</header>
+<header class="top"><div class="w">
+ <a class="logo" href="#inicio"><img src="img/logo-pmc.webp" width="300" height="203" alt="PMC Moto Racing"></a>
+ <nav class="menu" aria-label="Seções"><a href="#servicos">Serviços</a><a href="#suspensao">Suspensão</a><a href="#duvidas">Dúvidas</a><a href="#onde">Onde fica</a></nav>
+</div></header>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <span class="eyebrow">Oficina e motopeças · Juazeiro do Norte</span>
-      <h1>Sua moto resolvida <em>de vez</em>, na primeira vez.</h1>
-      <p class="lead">Oficina especializada em motos de alta e baixa cilindrada. Diagnóstico certo, peça certa e serviço feito por quem entende de performance.</p>
-      <div class="hero-ctas">
-        <a class="btn btn-whats js-whats" data-origem="hero" href="#" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.8-4.6-4-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
-          Agendar pelo WhatsApp
-        </a>
-        <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
-      </div>
-      <div class="chips">
-        <span class="chip">Alta e baixa cilindrada</span>
-        <span class="chip">Equipe de 6 profissionais</span>
-        <span class="chip">Peças à pronta entrega</span>
-      </div>
-    </div>
-    <img class="pic hero-pic" src="img/pmc-moto-garfo.jpg" alt="Moto em manutenção na oficina PMC">
-  </div>
+<main>
+<section class="hero" id="inicio">
+ <div class="w"><div class="txt">
+  <h1>Oficina de moto de <em>alta cilindrada</em> em Juazeiro do Norte</h1>
+  <p>Revisão, suspensão, diagnóstico e injeção eletrônica para Africa Twin, Tiger e outras motos grandes.</p>
+  <a class="bt" id="bt1" data-wa="Quero agendar um horário para a minha moto." href="https://wa.me/5588994027897"><svg aria-hidden="true"><use href="#zap"/></svg>Agendar minha moto</a>
+  <small>Segunda a sexta e sábado de manhã</small>
+ </div></div>
+ <div class="foto"><img src="img/africa-twin-na-rampa.jpg" width="1300" height="1476" fetchpriority="high" alt="Honda Africa Twin preta na rampa da oficina PMC Moto Racing, em Juazeiro do Norte"></div>
 </section>
 
-<div class="strip">
-  <div class="wrap">
-    <span>Revisão</span><span>Diagnóstico</span><span>Injeção eletrônica</span><span>Suspensão</span><span>Peças e óleo</span>
-  </div>
-</div>
+<section class="piso"><div class="w">
+ <p>A PMC Moto Racing é uma oficina especializada em motos de alta cilindrada em Juazeiro do Norte, na Cajuína São Geraldo. Aqui a sua moto é avaliada antes, e você aprova o orçamento antes do serviço. Para agendar, é só chamar no WhatsApp.</p>
+ <ul><li>Revisão e manutenção</li><li>Suspensão</li><li>Diagnóstico e injeção eletrônica</li><li>Peças e óleo</li></ul>
+</div></section>
 
-<!-- SERVIÇOS -->
-<section id="servicos">
-  <div class="wrap">
-    <span class="eyebrow">O que a gente faz</span>
-    <h2>Tudo que sua moto precisa num lugar só</h2>
-    <p class="lead">Da manutenção do dia a dia ao serviço que outras oficinas não pegam.</p>
-    <div class="grid grid-3">
-      <div class="card"><div class="ico">⚙</div><h3>Revisão completa</h3><p>Checagem geral, freios, transmissão, elétrica e ajustes. Você sabe o que foi feito e por quê.</p></div>
-      <div class="card"><div class="ico">🛢</div><h3>Troca de óleo e filtros</h3><p>Óleo certo para o seu motor, filtro e checagem rápida enquanto você espera.</p></div>
-      <div class="card"><div class="ico">🔧</div><h3>Troca de peças</h3><p>Motopeças na loja: a peça já está aqui, o serviço não fica parado esperando entrega.</p></div>
-      <div class="card"><div class="ico">↕</div><h3>Recuperação de suspensão</h3><p>Garfo e amortecedor recuperados, sem precisar trocar o conjunto inteiro.</p></div>
-      <div class="card"><div class="ico">🔍</div><h3>Diagnóstico</h3><p>Barulho, falha, consumo alto? A gente encontra a causa antes de trocar qualquer coisa.</p></div>
-      <div class="card"><div class="ico">⚡</div><h3>Injeção eletrônica</h3><p>Diagnóstico e reparo de injeção: falha, marcha lenta irregular e luz de injeção acesa.</p></div>
-    </div>
-  </div>
-</section>
+<section class="sec" id="servicos"><div class="w serv">
+ <figure><img src="img/mecanico-africa-twin-aberta.jpg" width="1300" height="1422" loading="lazy" alt="Mecânico da PMC trabalhando em uma Africa Twin desmontada na rampa"><figcaption>Africa Twin aberta para serviço na PMC.</figcaption></figure>
+ <div>
+  <h2>O que a sua moto grande precisa, feito aqui</h2>
+  <ul class="lista">
+   <li><h3>Revisão de moto de alta cilindrada</h3><p>Conferimos freios, transmissão, elétrica, fluidos e ajustes. No fim, você sabe o que foi feito e por quê.</p></li>
+   <li><h3>Diagnóstico e injeção eletrônica</h3><p>Luz da injeção acesa, falha, marcha lenta irregular ou consumo alto. Primeiro achamos a causa, depois falamos em trocar peça.</p></li>
+   <li><h3>Check-up antes de viajar</h3><p>Freio, pneu, corrente, óleo, luzes e bateria conferidos antes de você pegar a estrada.</p></li>
+   <li><h3>Troca de óleo, filtros e peças</h3><p>Óleo e filtro certos para o seu motor. A oficina também tem loja de motopeças: pergunte pela peça do seu modelo.</p></li>
+  </ul>
+ </div>
+</div></section>
 
-<!-- DESTAQUE SUSPENSÃO
-     CONFIRMAR COM O CLIENTE os valores antes de publicar (base: conversa do onboarding).
-     Se não autorizar valores, apagar o bloco .compare e manter só o texto. -->
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="feature">
-      <div>
-        <span class="eyebrow">Diferencial PMC</span>
-        <h2>Suspensão boa de novo, sem pagar o preço de uma nova</h2>
-        <p class="lead">Muita oficina manda trocar o conjunto. Aqui a gente recupera, quando dá para recuperar, e você paga uma fração do valor.</p>
-      </div>
-      <div>
-      <img class="pic" src="img/pmc-suspensao-bancada.jpg" alt="Suspensão desmontada na bancada da PMC" style="margin-bottom:12px">
-      <div class="compare">
-        <div class="bad"><small>Trocar o conjunto</small><strong>cerca de R$ 10 mil</strong></div>
-        <div class="good"><small>Recuperar na PMC</small><strong>cerca de R$ 900</strong></div>
-      </div>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="sec susp" id="suspensao"><div class="w">
+ <div>
+  <h2>Suspensão vazando ou batendo seco? Traga antes de trocar.</h2>
+  <p>A PMC desmonta, avalia e revitaliza a suspensão dianteira. Muitas vezes dá para recuperar o conjunto em vez de comprar outro, e isso só se sabe com a moto na bancada.</p>
+  <ul>
+   <li><b>Honda Africa Twin CRF 1000</b><span>Serviço de suspensão feito na nossa bancada</span></li>
+   <li><b>Triumph Tiger 900</b><span>Vazamento na suspensão resolvido na oficina</span></li>
+  </ul>
+  <a class="bt" data-wa="Quero avaliar a suspensão da minha moto." href="https://wa.me/5588994027897"><svg aria-hidden="true"><use href="#zap"/></svg>Avaliar minha suspensão</a>
+ </div>
+ <div class="par"><img src="img/frente-garfo-dourado.jpg" width="1080" height="1920" loading="lazy" alt="Moto big trail com garfo dourado na oficina"><img src="img/suspensao-africa-twin-bancada.jpg" width="505" height="900" loading="lazy" alt="Garfo da suspensão de uma Africa Twin CRF 1000 na bancada da PMC"></div>
+</div></section>
 
-<!-- POR QUE A PMC -->
-<section style="background:var(--bg2)">
-  <div class="wrap">
-    <span class="eyebrow">Por que a PMC</span>
-    <h2>Oficina de quem leva moto a sério</h2>
-    <div class="grid grid-3">
-      <div class="card"><h3>Resolve de primeira</h3><p>Diagnóstico antes da troca. Você não volta na semana seguinte com o mesmo problema.</p></div>
-      <div class="card"><h3>Preço explicado</h3><p>Orçamento antes de começar, item por item. Nada de surpresa na hora de pagar.</p></div>
-      <div class="card"><h3>Agilidade</h3><p>Equipe de 6 e peças na loja. Sua moto fica parada o mínimo possível.</p></div>
-    </div>
+<section class="sec dono"><div class="w">
+ <div class="v"><video controls playsinline preload="none" poster="img/capa-video.jpg" width="540" height="960"><source src="img/pmc-alta-cilindrada.mp4" type="video/mp4"></video></div>
+ <div>
+  <h2>Quem fala aqui é quem cuida da sua moto</h2>
+  <p>Em 30 segundos, conheça a oficina, as ferramentas e as motos que passam por ela.</p>
+  <dl>
+   <dt>Especialização em suspensão</dt><dd>Treinamento específico de suspensão concluído em 2026.</dd>
+   <dt>Curso Magnetron</dt><dd>Três dias de capacitação com os instrutores da marca.</dd>
+   <dt>Fluido da suspensão</dt><dd>Usamos Motul Fork Oil Factory Line, 100% sintético.</dd>
+  </dl>
+ </div>
+</div></section>
 
-    <!-- OPCIONAL, SÓ COM AUTORIZAÇÃO DO CLIENTE: atendimento a motos policiais
-    <div class="card" style="margin-top:16px"><h3>Confiança de quem não pode parar</h3><p>Fazemos a manutenção de motos de equipes policiais da região.</p></div>
-    -->
-  </div>
-</section>
+<section class="sec pede" id="agendar"><div class="w">
+ <div>
+  <h2>Diga qual é a moto e já chegue com a conversa andando</h2>
+  <ol>
+   <li><div><b>Marque a sua moto</b>O modelo e o que você precisa.</div></li>
+   <li><div><b>Mande no WhatsApp</b>A mensagem já vai escrita. Combinamos o horário.</div></li>
+   <li><div><b>Traga a moto</b>Avaliamos e passamos o orçamento antes de começar.</div></li>
+  </ol>
+ </div>
+ <form class="box" id="pedido" onsubmit="return false">
+  <fieldset><legend>Qual é a sua moto?</legend><div class="ops">
+   <label><input type="radio" name="m" value="Africa Twin" checked><span>Africa Twin</span></label>
+   <label><input type="radio" name="m" value="Tiger"><span>Tiger</span></label>
+   <label><input type="radio" name="m" value="de alta cilindrada, de outro modelo"><span>Outra de alta cilindrada</span></label>
+   <label><input type="radio" name="m" value="de baixa cilindrada"><span>Baixa cilindrada</span></label>
+  </div></fieldset>
+  <fieldset><legend>O que ela precisa?</legend><div class="ops">
+   <label><input type="radio" name="s" value="revisão" checked><span>Revisão</span></label>
+   <label><input type="radio" name="s" value="serviço na suspensão"><span>Suspensão</span></label>
+   <label><input type="radio" name="s" value="diagnóstico de uma falha"><span>Está falhando</span></label>
+   <label><input type="radio" name="s" value="check-up para viajar"><span>Vou viajar</span></label>
+   <label><input type="radio" name="s" value="uma peça"><span>Peça</span></label>
+  </div></fieldset>
+  <a class="bt" id="btp" data-wa="Minha moto é Africa Twin e preciso de revisão." href="https://wa.me/5588994027897"><svg aria-hidden="true"><use href="#zap"/></svg>Enviar no WhatsApp</a>
+  <small>Você confere a mensagem antes de enviar.</small>
+ </form>
+</div></section>
 
-<!-- POR DENTRO DA OFICINA (fotos do Instagram @pmc.motoracing) -->
-<section style="padding-bottom:0">
-  <div class="wrap">
-    <span class="eyebrow">Por dentro da PMC</span>
-    <h2>Serviço feito com cuidado e produto de qualidade</h2>
-    <div class="gallery">
-      <figure><img class="pic" src="img/pmc-pecas.jpg" alt="Peças desmontadas para revisão"><figcaption>Cada peça revisada antes de voltar pra moto</figcaption></figure>
-      <figure><img class="pic" src="img/pmc-motul-fork-oil.jpg" alt="Motul Fork Oil usado na oficina"><figcaption>Fluido Motul Fork Oil 100% sintético na suspensão</figcaption></figure>
-      <figure><img class="pic" src="img/pmc-certificado.jpg" alt="Certificado de capacitação da equipe PMC" style="object-position:center 25%"><figcaption>Equipe em capacitação constante</figcaption></figure>
-    </div>
-  </div>
-</section>
+<section class="sec" id="duvidas"><div class="w duv">
+ <div><h2>Dúvidas de quem tem moto grande</h2><img src="img/bancada-ferramentas.jpg" width="1300" height="694" loading="lazy" alt="Painel de ferramentas da oficina PMC Moto Racing"></div>
+ <div>
+  <details open><summary>Onde fazer revisão de Africa Twin em Juazeiro do Norte?</summary><p>Na PMC Moto Racing, na Rua da Imprensa, 390, Cajuína São Geraldo. A oficina é especializada em motos de alta cilindrada e atende Africa Twin. Agende pelo WhatsApp (88) 99402-7897.</p></details>
+  <details><summary>Vocês mexem em suspensão de moto grande?</summary><p>Sim. Fazemos revisão e revitalização de suspensão, inclusive quando há vazamento. Já fizemos esse serviço em Africa Twin CRF 1000 e em Tiger 900.</p></details>
+  <details><summary>O orçamento sai antes do serviço?</summary><p>Sim. Avaliamos a moto e você aprova o orçamento antes de começarmos.</p></details>
+  <details><summary>Quanto tempo a moto fica na oficina?</summary><p>Depende do serviço e da peça. O prazo vai junto com o orçamento, depois da avaliação.</p></details>
+  <details><summary>Atendem moto de baixa cilindrada?</summary><p>Sim. A especialidade é alta cilindrada, mas também fazemos revisão, troca de óleo e manutenção em motos do dia a dia.</p></details>
+ </div>
+</div></section>
 
-<!-- COMO FUNCIONA -->
-<section>
-  <div class="wrap">
-    <span class="eyebrow">Como funciona</span>
-    <h2>Simples assim</h2>
-    <div class="steps">
-      <div class="step"><div><h3>Chama no WhatsApp</h3><p>Conta o modelo da moto e o que está acontecendo.</p></div></div>
-      <div class="step"><div><h3>Traz a moto</h3><p>A gente avalia e passa o orçamento antes de mexer em qualquer coisa.</p></div></div>
-      <div class="step"><div><h3>Sai resolvido</h3><p>Serviço feito, explicado, e moto pronta para rodar.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section style="background:var(--bg2)">
-  <div class="wrap">
-    <span class="eyebrow">Dúvidas</span>
-    <h2>Perguntas frequentes</h2>
-    <details><summary>Vocês atendem só moto grande?</summary><p>Não. Atendemos motos de alta e baixa cilindrada. Chama no WhatsApp e informa o modelo.</p></details>
-    <details><summary>Passa orçamento antes?</summary><p>Sim. Avaliamos a moto e você aprova o orçamento antes de qualquer serviço.</p></details>
-    <details><summary>Quanto tempo a moto fica na oficina?</summary><p>Depende do serviço. Troca de óleo e ajustes simples costumam sair no mesmo dia. Para os demais, informamos o prazo no orçamento.</p></details>
-    <details><summary>Vocês vendem peças avulsas?</summary><p>Sim, temos loja de motopeças e acessórios. Pergunte pelo WhatsApp se temos a peça do seu modelo.</p></details>
-    <details><summary>Precisa agendar?</summary><p>Recomendamos chamar no WhatsApp antes para garantir o horário e já adiantar o diagnóstico.</p></details>
-  </div>
-</section>
-
-<!-- LOCAL -->
-<section id="local">
-  <div class="wrap local">
-    <div class="info">
-      <span class="eyebrow">Onde estamos</span>
-      <h2>Venha até a PMC</h2>
-      <p><strong>Endereço:</strong><br>Rua da Imprensa, 390 · Cajuína São Geraldo<br>Juazeiro do Norte · CE</p>
-      <p><strong>Horário:</strong><br>Segunda a sexta: 8h às 12h e 13h30 às 17h30<br>Sábado: 8h às 12h</p>
-      <p><strong>Instagram:</strong> <a href="https://instagram.com/pmc.motoracing" target="_blank" rel="noopener" style="color:var(--brand)">@pmc.motoracing</a></p>
-      <p style="margin-top:18px"><a class="btn btn-whats js-whats" data-origem="local" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a></p>
-    </div>
-    <div class="map">
-      <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa PMC Moto Racing"
-        src="https://www.google.com/maps?q=Rua+da+Imprensa,+390,+Juazeiro+do+Norte,+CE&output=embed"></iframe>
-    </div>
-  </div>
-</section>
-
-<!-- CTA FINAL -->
-<section class="final">
-  <div class="wrap">
-    <h2>Sua moto merece oficina de especialista</h2>
-    <p class="lead">Chama agora, conta o que está acontecendo e já sai com o horário marcado.</p>
-    <a class="btn btn-whats js-whats" data-origem="final" href="#" target="_blank" rel="noopener">Falar com a PMC no WhatsApp</a>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">PMC Moto Racing · Oficina e Motopeças · Juazeiro do Norte, CE</div>
-</footer>
-
-<a class="float js-whats" data-origem="flutuante" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
-  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.8-4.6-4-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
-</a>
-
+<section class="sec end" id="onde"><div class="w">
+ <figure><img src="img/galpao-pmc.jpg" width="950" height="1386" loading="lazy" alt="Galpão da PMC Moto Racing com motos nas rampas e piso azul"></figure>
+ <div>
+  <h2>Onde fica a PMC</h2>
+  <address>Rua da Imprensa, 390<br>Cajuína São Geraldo<br>Juazeiro do Norte, CE<br>CEP 63022-355<br>WhatsApp (88) 99402-7897</address>
+  <table><tr><td>Segunda a sexta</td><td>8h às 12h e 13h30 às 17h30</td></tr><tr><td>Sábado</td><td>8h às 12h</td></tr></table>
+  <div class="acoes"><a class="bt" data-wa="Quero agendar um horário para a minha moto." href="https://wa.me/5588994027897"><svg aria-hidden="true"><use href="#zap"/></svg>Agendar minha moto</a>
+  <a class="bt vaz" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=PMC+Moto+Racing+Rua+da+Imprensa+390+Juazeiro+do+Norte">Como chegar</a></div>
+ </div>
+</div></section>
+</main>
+<footer><div class="w"><span>PMC Moto Racing, Juazeiro do Norte, CE</span><a href="https://www.instagram.com/pmc.motoracing/" target="_blank" rel="noopener">@pmc.motoracing</a></div></footer>
+<a class="bt fixo" data-wa="Quero agendar um horário para a minha moto." href="https://wa.me/5588994027897"><svg aria-hidden="true"><use href="#zap"/></svg>Agendar minha moto</a>
 <script>
-  // Número da bio do Instagram (w.app/88994027897)
-  var WHATS = "5588994027897";
-  var MSG = "Olá! Vim pelo site da PMC e quero agendar um serviço para minha moto.";
-  // Mensagem varia por origem (Google / Instagram / site) para a recepção saber de onde veio
-  var p = new URLSearchParams(location.search), src = (p.get("utm_source")||"").toLowerCase();
-  if (p.get("gclid") || src.indexOf("google")>-1) MSG = "Olá! Vi a PMC no Google e quero agendar um serviço para minha moto.";
-  else if (p.get("fbclid") || src.indexOf("ig")>-1 || src.indexOf("insta")>-1 || src.indexOf("facebook")>-1 || src.indexOf("meta")>-1) MSG = "Olá! Vi a PMC no Instagram e quero agendar um serviço para minha moto.";
-  var url = "https://wa.me/" + WHATS + "?text=" + encodeURIComponent(MSG);
-  document.querySelectorAll(".js-whats").forEach(function(a){
-    a.href = url;
-    a.addEventListener("click", function(){
-      if (window.fbq) fbq("track","Lead",{origem:a.dataset.origem});
-      if (window.dataLayer) dataLayer.push({event:"clique_whatsapp",origem:a.dataset.origem});
-    });
-  });
+(function(){var f=document.getElementById('pedido'),b=document.getElementById('btp');
+function t(){b.dataset.wa='Minha moto é '+f.m.value+' e preciso de '+f.s.value+'.';if(window.pb5wa)pb5wa()}
+f.addEventListener('change',t);
+var x=document.querySelector('.fixo');if('IntersectionObserver'in window)new IntersectionObserver(function(e){x.classList.toggle('on',!e[0].isIntersecting&&e[0].boundingClientRect.top<0)}).observe(document.getElementById('bt1'));})();
 </script>
+<script>
+/* PB5: link do WhatsApp com rodízio de números e mensagem por origem. <a data-wa="Quero o quarto duplo."> acrescenta esse texto no fim da mensagem. O rastreio (pixel, GTM, conversão) é instalado pelo rastreio.py. */
+(function(){var C={numeros:["5588994027897"],mensagem:"Olá! Vi o site e gostaria de atendimento.",google:"Olá! Vim pelo Google e gostaria de atendimento.",instagram:"Olá! Vim pelo Instagram e gostaria de atendimento."};
+var q=new URLSearchParams(location.search),s=(q.get('utm_source')||'').toLowerCase(),o='';
+if(q.has('gclid')||q.has('gbraid')||q.has('wbraid')||/google/.test(s))o='google';else if(q.has('fbclid')||/^(ig|fb)$|insta|face|meta/.test(s))o='instagram';
+var i=null;try{if(o)sessionStorage.setItem('pb5_o',o);o=sessionStorage.getItem('pb5_o')||o;i=localStorage.getItem('pb5_wa')}catch(e){}
+if(i===null||!C.numeros[+i]){i=Math.floor(Math.random()*C.numeros.length);try{localStorage.setItem('pb5_wa',i)}catch(e){}}
+window.pb5wa=function(){document.querySelectorAll('[data-wa]').forEach(function(a){a.href='https://wa.me/'+C.numeros[+i]+'?text='+encodeURIComponent((C[o]||C.mensagem)+(a.dataset.wa?' '+a.dataset.wa:''));a.target='_blank';a.rel='noopener'})};pb5wa();})();
+</script>
+
 </body>
 </html>
