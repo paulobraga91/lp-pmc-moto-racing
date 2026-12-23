@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://paulobraga91.github.io/lp-pmc-moto-racing/sitemap.xml
+Sitemap: https://pmcmotoracing.com.br/sitemap.xml
